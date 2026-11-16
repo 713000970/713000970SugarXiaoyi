@@ -1,10 +1,10 @@
 {
-  "weekCode": "2026-W45",
-  "weekStart": "2026-11-02",
-  "weekEnd": "2026-11-08",
-  "publishDate": "2026-11-09",
-  "publishedAtBeijing": "2026-11-09T16:02:35+08:00",
+  "weekCode": "2026-W46",
+  "weekStart": "2026-11-09",
+  "weekEnd": "2026-11-15",
+  "publishDate": "2026-11-16",
+  "publishedAtBeijing": "2026-11-16T15:29:17+08:00",
   "source": "github-actions",
-  "markdown": "weekly/2026-W45-周报.md",
-  "html": "weekly-html/2026-W45-周报.html"
+  "markdown": "weekly/2026-W46-周报.md",
+  "html": "weekly-html/2026-W46-周报.html"
 }
